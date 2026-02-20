@@ -1,0 +1,9 @@
+streamlit
+pandas
+pdfplumber
+langchain
+langchain-openai
+langchain-chroma
+chromadb
+python-dotenv
+httpx
